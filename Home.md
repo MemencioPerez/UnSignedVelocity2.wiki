@@ -9,3 +9,5 @@ Welcome to the UnSignedVelocity wiki!
 [3. Commands](https://github.com/MemencioPerez/UnSignedVelocity/wiki/3.-Commands)
 
 [4. Configuration](https://github.com/MemencioPerez/UnSignedVelocity/wiki/4.-Configuration)
+
+[5. Frequently Asked Questions (FAQ)](https://github.com/MemencioPerez/UnSignedVelocity2/wiki/5.-Frequently-Asked-Questions-(FAQ))
